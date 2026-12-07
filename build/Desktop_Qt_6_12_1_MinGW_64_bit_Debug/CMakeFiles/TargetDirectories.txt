@@ -1,0 +1,5 @@
+D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/AspirasiMahasiswa.dir
+D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/edit_cache.dir
+D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/rebuild_cache.dir
+D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/AspirasiMahasiswa_autogen_timestamp_deps.dir
+D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/CMakeFiles/AspirasiMahasiswa_autogen.dir

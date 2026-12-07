@@ -1,0 +1,15 @@
+# ninja log v6
+11	927	8183475411652077	AspirasiMahasiswa_autogen/timestamp	4918e19971b44a95
+11	927	8183475411652077	AspirasiMahasiswa_autogen/mocs_compilation.cpp	4918e19971b44a95
+11	927	8183475411652077	D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/AspirasiMahasiswa_autogen/timestamp	4918e19971b44a95
+11	927	8183475411652077	D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/AspirasiMahasiswa_autogen/mocs_compilation.cpp	4918e19971b44a95
+979	1567	8183475413155978	CMakeFiles/AspirasiMahasiswa.dir/src/logika/validasi.cpp.obj	3392561a1286f5ed
+964	1568	8183475413015976	CMakeFiles/AspirasiMahasiswa.dir/src/logika/utilitas.cpp.obj	74ec2fc50f73ba7a
+957	1569	8183475412940837	CMakeFiles/AspirasiMahasiswa.dir/src/logika/data.cpp.obj	6864af71fb3f35ad
+971	1574	8183475413085952	CMakeFiles/AspirasiMahasiswa.dir/src/logika/masalah.cpp.obj	68b14a50c1a60a6c
+987	1790	8183475413240761	CMakeFiles/AspirasiMahasiswa.dir/src/logika/penyimpanan.cpp.obj	3dab06aa3e1c8b86
+994	1848	8183475413306895	CMakeFiles/AspirasiMahasiswa.dir/src/logika/aspirasi.cpp.obj	d1b2392e5de0706
+935	3458	8183475412724777	CMakeFiles/AspirasiMahasiswa.dir/AspirasiMahasiswa_autogen/mocs_compilation.cpp.obj	6776aec2020c2e66
+942	3882	8183475412796126	CMakeFiles/AspirasiMahasiswa.dir/src/main.cpp.obj	3fc471b3ab6ba2b
+950	4626	8183475412874849	CMakeFiles/AspirasiMahasiswa.dir/src/gui/mainwindow.cpp.obj	d509828cbbaa9157
+4626	4953	8183475449630178	AspirasiMahasiswa.exe	9327e32d2c2d3999
