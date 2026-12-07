@@ -1,7 +1,7 @@
 // masalah.cpp - tambahMasalah & hitungSuara
 #include "masalah.h"
-#include "logika/data.h"
-#include "logika/utilitas.h"
+#include "core/data.h"
+#include "core/utilitas.h"
 using namespace std;
 
 // ------------------------------------------

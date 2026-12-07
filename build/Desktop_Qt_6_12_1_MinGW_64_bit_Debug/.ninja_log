@@ -1,0 +1,19 @@
+# ninja log v6
+17	1321	8183508434945846	AspirasiMahasiswa_autogen/timestamp	4918e19971b44a95
+17	1321	8183508434945846	AspirasiMahasiswa_autogen/mocs_compilation.cpp	4918e19971b44a95
+17	1321	8183508434945846	D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/AspirasiMahasiswa_autogen/timestamp	4918e19971b44a95
+17	1321	8183508434945846	D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/AspirasiMahasiswa_autogen/mocs_compilation.cpp	4918e19971b44a95
+1365	2240	8183508437054789	CMakeFiles/AspirasiMahasiswa.dir/src/core/data.cpp.obj	75abfebd739f38b5
+1333	5693	8183508436725420	CMakeFiles/AspirasiMahasiswa.dir/AspirasiMahasiswa_autogen/mocs_compilation.cpp.obj	eae9df4eb9fce643
+24	339	8183511984584348	AspirasiMahasiswa_autogen/timestamp	4918e19971b44a95
+24	339	8183511984584348	AspirasiMahasiswa_autogen/mocs_compilation.cpp	4918e19971b44a95
+24	339	8183511984584348	D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/AspirasiMahasiswa_autogen/timestamp	4918e19971b44a95
+24	339	8183511984584348	D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug/AspirasiMahasiswa_autogen/mocs_compilation.cpp	4918e19971b44a95
+361	1208	8183511987960053	CMakeFiles/AspirasiMahasiswa.dir/src/core/utilitas.cpp.obj	3f2fcb03e461e2d1
+382	1210	8183511988175422	CMakeFiles/AspirasiMahasiswa.dir/src/core/validasi.cpp.obj	19c2f4c68746381d
+372	1235	8183511988062068	CMakeFiles/AspirasiMahasiswa.dir/src/core/masalah.cpp.obj	26b49273c7040725
+395	1626	8183511988295442	CMakeFiles/AspirasiMahasiswa.dir/src/core/penyimpanan.cpp.obj	f3c7e86cf952f2c2
+406	1736	8183511988414754	CMakeFiles/AspirasiMahasiswa.dir/src/core/aspirasi.cpp.obj	b7a0da358b08a0cc
+340	5359	8183511987757491	CMakeFiles/AspirasiMahasiswa.dir/src/app/main.cpp.obj	b86d18adf9b2ee88
+350	6766	8183511987848731	CMakeFiles/AspirasiMahasiswa.dir/src/ui/mainwindow.cpp.obj	9f007f263ddc21
+6768	7678	8183512052030350	AspirasiMahasiswa.exe	b60fe92fe11d401f

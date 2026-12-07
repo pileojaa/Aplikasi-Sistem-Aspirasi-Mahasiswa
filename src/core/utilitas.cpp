@@ -1,6 +1,6 @@
 // utilitas.cpp - bersihkanTeks & cekPin
 #include "utilitas.h"
-#include "logika/data.h"
+#include "core/data.h"
 using namespace std;
 
 // ------------------------------------------

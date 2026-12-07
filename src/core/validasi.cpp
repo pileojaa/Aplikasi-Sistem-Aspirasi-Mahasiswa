@@ -1,6 +1,6 @@
 // validasi.cpp - formatNIMBenar & sudahMemilih
 #include "validasi.h"
-#include "logika/data.h"
+#include "core/data.h"
 using namespace std;
 
 // ------------------------------------------

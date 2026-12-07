@@ -1,6 +1,6 @@
 // mainwindow.cpp - tampilan GUI. Semua logika dipanggil dari modul non-GUI
 // (aspirasi.h, masalah.h, validasi.h, penyimpanan.h, utilitas.h).
-#include "gui/mainwindow.h"
+#include "ui/mainwindow.h"
 
 #include <string>
 
@@ -25,11 +25,11 @@
 #include <QTableWidget>
 #include <QVBoxLayout>
 
-#include "logika/data.h"
-#include "logika/aspirasi.h"
-#include "logika/masalah.h"
-#include "logika/penyimpanan.h"
-#include "logika/utilitas.h"
+#include "core/data.h"
+#include "core/aspirasi.h"
+#include "core/masalah.h"
+#include "core/penyimpanan.h"
+#include "core/utilitas.h"
 
 // ==========================================
 // TEMA: ubah nilai di sini, seluruh tampilan ikut berubah

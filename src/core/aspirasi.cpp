@@ -2,11 +2,11 @@
 //              teksTop3, teksLaporan
 #include <sstream>
 #include "aspirasi.h"
-#include "logika/data.h"
-#include "logika/utilitas.h"
-#include "logika/masalah.h"
-#include "logika/validasi.h"
-#include "logika/penyimpanan.h"
+#include "core/data.h"
+#include "core/utilitas.h"
+#include "core/masalah.h"
+#include "core/validasi.h"
+#include "core/penyimpanan.h"
 using namespace std;
 
 bool inisialisasiData() {

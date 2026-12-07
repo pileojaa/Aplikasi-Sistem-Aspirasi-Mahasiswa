@@ -2,8 +2,8 @@
 #include <fstream>
 #include <sstream>
 #include "penyimpanan.h"
-#include "logika/data.h"
-#include "logika/masalah.h"
+#include "core/data.h"
+#include "core/masalah.h"
 using namespace std;
 
 // ------------------------------------------

@@ -1,0 +1,5 @@
+Kualitas Dosen|1|0
+Fasilitas Gedung|2|0
+Renovasi Gedung Kelas|2|0
+Internet & WiFi Kampus|0|0
+Kegiatan Diluar Matakuliah|1|0

@@ -1,8 +1,8 @@
 // main.cpp - titik masuk aplikasi Qt
 #include <QApplication>
 #include <QDir>
-#include "gui/mainwindow.h"
-#include "logika/aspirasi.h"
+#include "ui/mainwindow.h"
+#include "core/aspirasi.h"
 
 int main(int argc, char *argv[])
 {

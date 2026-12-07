@@ -1,0 +1,78 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "AspirasiMahasiswa",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "AspirasiMahasiswa::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-AspirasiMahasiswa-Debug-fa28291ab6a34f4b6260.json",
+					"name" : "AspirasiMahasiswa",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "AspirasiMahasiswa_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-AspirasiMahasiswa_autogen-Debug-0536cd181d82e3e90347.json",
+					"name" : "AspirasiMahasiswa_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "AspirasiMahasiswa_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-AspirasiMahasiswa_autogen_timestamp_deps-Debug-f06c323d1794cef8083a.json",
+					"name" : "AspirasiMahasiswa_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa/build/Desktop_Qt_6_12_1_MinGW_64_bit_Debug",
+		"source" : "D:/Project/SistemAspirasiMahasiswa/Aplikasi-Sistem-Aspirasi-Mahasiswa"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

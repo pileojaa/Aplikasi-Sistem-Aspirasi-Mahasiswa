@@ -8,20 +8,20 @@ set(CMAKE_AUTOMOC ON)
 find_package(Qt6 REQUIRED COMPONENTS Widgets)
 
 qt_add_executable(AspirasiMahasiswa
-    src/main.cpp
+    src/app/main.cpp
     # --- GUI (Qt) ---
-    src/gui/mainwindow.h
-    src/gui/mainwindow.cpp
+    src/ui/mainwindow.h
+    src/ui/mainwindow.cpp
     # --- logika (tanpa Qt) ---
-    src/logika/data.h src/logika/data.cpp
-    src/logika/utilitas.h src/logika/utilitas.cpp
-    src/logika/masalah.h src/logika/masalah.cpp
-    src/logika/validasi.h src/logika/validasi.cpp
-    src/logika/penyimpanan.h src/logika/penyimpanan.cpp
-    src/logika/aspirasi.h src/logika/aspirasi.cpp
+    src/core/data.h src/core/data.cpp
+    src/core/utilitas.h src/core/utilitas.cpp
+    src/core/masalah.h src/core/masalah.cpp
+    src/core/validasi.h src/core/validasi.cpp
+    src/core/penyimpanan.h src/core/penyimpanan.cpp
+    src/core/aspirasi.h src/core/aspirasi.cpp
 )
 
-# Semua #include relatif terhadap folder src/, mis. "logika/data.h"
+# Semua #include relatif terhadap folder src/, mis. "core/data.h"
 target_include_directories(AspirasiMahasiswa PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
 target_link_libraries(AspirasiMahasiswa PRIVATE Qt6::Widgets)
